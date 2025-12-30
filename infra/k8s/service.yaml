@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: optimistic-edison-bca6f0a670-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: optimistic-edison-bca6f0a670
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
